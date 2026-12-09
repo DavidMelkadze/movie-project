@@ -1,19 +1,22 @@
 import Favorites from "./pages/Favorites";
 import Navbar from "./components/Navbar";
 import { Routes, Route } from "react-router-dom";
+import { MovieProvider } from "./contexts/MovieContext";
 import Home from "./pages/Home";
-import "./css/App.css"
+import "./css/App.css";
 
 export default function App() {
   return (
-    <>
-      <Navbar />
-      <main className="main-content">
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/favorites" element={<Favorites />} />
-        </Routes>
-      </main>
-    </>
+    <MovieProvider>
+      <>
+        <Navbar />
+        <main className="main-content">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/favorites" element={<Favorites />} />
+          </Routes>
+        </main>
+      </>
+    </MovieProvider>
   );
 }

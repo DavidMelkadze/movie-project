@@ -1,4 +1,4 @@
-import "../css/favorites.css";
+import "../css/Favorites.css";
 import MovieCard from "../components/MovieCard";
 
 export default function Favorites() {
